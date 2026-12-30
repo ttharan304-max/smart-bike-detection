@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Bike Detection</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><small>SMART MOBILITY · SENSOR LAB</small><h1>Smart Bike Detection</h1><p>Simulated bicycle detection at a cycle-lane monitoring point.</p></header>
+<section class="panel"><h2>Sensor simulator</h2><div class="lane" id="lane"><span id="marker">🚲</span><span class="beam"></span></div>
+<label>Object type <select id="object"><option value="bike">Bicycle</option><option value="person">Pedestrian</option><option value="none">No object</option></select></label>
+<label>Distance (cm) <output id="distanceValue"></output><input type="range" id="distance" min="10" max="300" value="80"></label>
+<div class="actions"><button id="scan">Run scan</button><button id="auto">Start continuous scans</button><button id="reset">Reset</button></div><p id="status" aria-live="polite">Ready to scan.</p></section>
+<section class="metrics"><article><strong id="count">0</strong><span>Bike detections</span></article><article><strong id="scans">0</strong><span>Total scans</span></article></section>
+<section><h2>Detection log</h2><ol id="log" aria-live="polite"></ol></section>
+<footer>Educational simulation · No physical sensor connected</footer></main><script src="app.js"></script></body></html>
